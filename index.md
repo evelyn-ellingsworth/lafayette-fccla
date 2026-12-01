@@ -28,15 +28,19 @@ description: "Learn about FCCLA at Lafayette Senior High School."
 
 
 <div class="wrapper">
-<div class="text-centered">  
+<div class="text-container-centered">  
+  <div class ="text-centered">
   <h2>Who We Are</h2>
         <p>
           Family, Community, and Career Leaders of America (FCCLA) is a nation-wide Career and Technical Student Organization for students interested in Family and Consumer Science (FCS). Through FCCLA, students are able to develop skills that will aid them in their personal and professional life. Founded in 1945, members have been making a difference in their schools and community through community service and Family and Consumer Science education. 
         </p>
+  </div>
+  <div class = "image centered">
    <img src="{{site.baseurl}}/assets/images/officalDress.JPG"
           alt="Picture of FCCLA"
           class="image-size-1">
       </div>
+</div>
 </div>    
 
   <div class ="rotate-section">
