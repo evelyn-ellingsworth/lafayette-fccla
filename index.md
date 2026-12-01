@@ -76,7 +76,7 @@ description: "Learn about FCCLA at Lafayette Senior High School."
         </p>
       </div>
       <div class ="right-aligned-image-content">
-      <img src="{{site.baseurl}}/assets/images/nat-fin.png"
+      <img src="{{site.baseurl}}/assets/images/starAwards.png"
           alt="Picture of FCCLA"
           class="image-size-1">
       </div>
