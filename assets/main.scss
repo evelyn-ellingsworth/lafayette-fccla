@@ -28,8 +28,29 @@
     text-align: center;
     width: 300px;
 }
-
-
+.text-container-centered{
+  max-width: 900px;
+  margin: 0 auto;
+  padding-top: 20px;
+}
+.text-centered h3{
+  font-weight: bold;
+  text-align: center;
+}
+.text-centered h2{
+  font-weight: bold;
+  color: #ef3e42
+}
+.text-centered p{
+   text-indent: 2em; 
+}
+.image-centered img {
+  max-width: 300px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+ 
 //bruce banner
 .banner {
   width: 100%;
