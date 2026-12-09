@@ -45,7 +45,8 @@
    text-indent: 2em; 
 }
 .image-centered img {
-  min-width: 1000px;
+  min-width: 300px;
+  max-width:1000px;
   width: 100%;
   height: auto;
   display: block;
