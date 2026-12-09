@@ -14,7 +14,7 @@ description: "Learn about the current officers for Lafayette FCCLA."
   
 <div class="wrapper">
   <div class="officer-overview">
-      <h3> Lafayette FCCLA is lucky to have two amazing advisors to support our members achieve their goals.</h3>
+      <h3> Lafayette FCCLA is lucky to have two amazing advisors to support our members in achieving their goals.</h3>
   </div> 
 
   <!--president-->
@@ -37,7 +37,7 @@ description: "Learn about the current officers for Lafayette FCCLA."
     <figure class="image-item-2">
       <div class="text-content">
         <h2>Advisor</h2>
-        <h3>Mrs. Mullens</h3>
+        <h3>Mrs. Mullins</h3>
         <p>An advisor's role is to provide support and advice for the officer team and all members. They sponsor FCCLA on a school level and manage everything from chapter meetings to National Convention.
         </p>
         <p>I graduated with my Family and Consumer Sciences Education degree from Western Kentucky a university. This is my twelfth year teaching FCS and my second year as an FCCLA Adviser at Lafayette. I was an FCCLA Adviser at another KY high school for four years. I currently teach Fashion and Interior Design I, II, and III, and Childcare Services I and II.  I always knew I wanted to be a teacher and I chose FCS because I loved the classes and opportunities that I had as an FCS student at Lafayette and in FCCLA. The best part about my job is seeing students grow and helping them reach their own career goals!  
